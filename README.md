@@ -5,9 +5,9 @@
 <br/>
 
 
-### Achievements
+### Portfolio
 
-- **Codeforces National Rank 70 (Pakistan)** out of thousands of competitive coders.
+[abdullahzafar.tech](https://abdullahzafar.tech/)
 
 ---
 
